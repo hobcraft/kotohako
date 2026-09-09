@@ -6,14 +6,19 @@ permalink: /en/support/
 
 # Kotohako Support
 
-Questions, bug reports and requests are all welcome.
+Questions, bug reports and requests are all welcome. Please email us.
 
 ## Getting in touch
 
-**[Report it on GitHub Issues](https://github.com/hobcraft/kotohako/issues)**
+**Email: yumsaki@gol.com**
 
-For a bug report, it helps a lot to know which Mac you are using (which generation of Apple silicon),
-your macOS version, and which file format it happened with.
+We reply within a few days. For a bug report, it helps a lot to include:
+
+- which Mac you are using (which generation of Apple silicon)
+- your macOS version
+- which file format it happened with
+
+If you prefer GitHub, you can also [open an issue](https://github.com/hobcraft/kotohako/issues).
 
 ## Requirements
 

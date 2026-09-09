@@ -6,14 +6,19 @@ permalink: /support/
 
 # Kotohako サポート
 
-ご質問・不具合のご報告・ご要望は、下記からお寄せください。
+ご質問・不具合のご報告・ご要望は、メールでお寄せください。
 
 ## お問い合わせ
 
-**[GitHub Issues でご報告](https://github.com/hobcraft/kotohako/issues)**
+**メール: yumsaki@gol.com**
 
-不具合のご報告の際は、お使いの Mac の機種（Apple M シリーズの世代）、macOS のバージョン、
-どのファイル形式で起きたかを添えていただけると調査が早く進みます。
+数日以内に返信します。不具合のご報告の際は、以下を添えていただけると調査が早く進みます。
+
+- お使いの Mac の機種（Apple M シリーズの世代）
+- macOS のバージョン
+- どのファイル形式で起きたか
+
+GitHub をお使いの方は [GitHub Issues](https://github.com/hobcraft/kotohako/issues) でも受け付けています。
 
 ## 動作環境
 
