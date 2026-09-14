@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Support
+description: "Support and frequently asked questions for Kotohako, the on-device transcription app for Mac."
+lang: en_US
 permalink: /en/support/
 ---
 

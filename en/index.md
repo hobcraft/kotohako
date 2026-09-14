@@ -1,6 +1,8 @@
 ---
 layout: default
-title: Kotohako
+title: Transcribe video and audio on your Mac
+description: "Kotohako transcribes video and audio entirely on your Mac. The audio never leaves it."
+lang: en_US
 permalink: /en/
 ---
 
@@ -27,7 +29,7 @@ A 30-minute video takes about 12 seconds. A 12-hour recording works too.
 “Write up as meeting minutes”, “Summarize in three lines”, “Extract action items only” —
 37 instructions are included (11 are shown to start with; the rest can be turned on in settings).
 Pick one, click **Copy with Prompt**, and the instruction and the transcript are copied together.
-Paste it into ChatGPT or Claude.
+Paste it into your generative AI assistant.
 
 You can add your own instructions too.
 

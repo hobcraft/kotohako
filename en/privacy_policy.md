@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Privacy Policy
+description: "Kotohako collects no personal information. Everything it handles stays on your Mac."
+lang: en_US
 permalink: /en/privacy/
 ---
 
