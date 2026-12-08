@@ -12,7 +12,7 @@ Questions, bug reports and requests are all welcome. Please email us.
 
 ## Getting in touch
 
-**Email: yumsaki@gol.com**
+**Email: hobcraft.apps@icloud.com**
 
 We reply within a few days. For a bug report, it helps a lot to include:
 

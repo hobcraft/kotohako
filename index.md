@@ -4,8 +4,6 @@ title: Kotohako
 permalink: /
 ---
 
-[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
-
 # Kotohako
 
 動画・音声ファイルを、その Mac の中だけで文字起こしする macOS アプリです。
@@ -67,6 +65,4 @@ Intel Mac では動作しません。
 
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
-- [English]({{ site.baseurl }}/en/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

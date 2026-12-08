@@ -6,8 +6,6 @@ lang: en_US
 permalink: /en/
 ---
 
-[← All apps by hobcraft](https://hobcraft.github.io/en/)
-
 # Kotohako
 
 A macOS app that transcribes video and audio files entirely on your Mac.
@@ -71,4 +69,3 @@ macOS 26 or later, on a Mac with Apple silicon (M1 or later). It does not run on
 - [Privacy Policy]({{ site.baseurl }}/en/privacy/)
 - [日本語のページ]({{ site.baseurl }}/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>

@@ -10,7 +10,7 @@ permalink: /support/
 
 ## お問い合わせ
 
-**メール: yumsaki@gol.com**
+**メール: hobcraft.apps@icloud.com**
 
 数日以内に返信します。不具合のご報告の際は、以下を添えていただけると調査が早く進みます。
 
