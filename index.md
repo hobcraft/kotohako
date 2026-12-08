@@ -15,6 +15,14 @@ permalink: /
 
 **音声がインターネットに出ることはありません。**
 
+<div class="shots">
+  <img src="{{ site.baseurl }}/assets/01.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/02.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/03.png" alt="" loading="lazy">
+</div>
+
+ほかの画面は [App Store](https://apps.apple.com/jp/app/id6808834566) で見られます。
+
 ## できること
 
 ### まとめて処理できる
