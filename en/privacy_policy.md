@@ -8,8 +8,6 @@ permalink: /en/privacy/
 
 # Kotohako Privacy Policy
 
-Last updated: September 4, 2026
-
 ## Introduction
 
 Kotohako (“the app”) respects your privacy. This policy explains how the app handles information.
@@ -61,8 +59,10 @@ information from anyone.
 
 ## Changes to this policy
 
-If this policy changes, this page will be updated and the date above revised.
+If this policy changes, this page will be updated and the date below revised.
 
 ## Contact
 
 Questions about this policy can be sent through the [support page]({{ site.baseurl }}/en/support/).
+
+Last updated: September 4, 2026
