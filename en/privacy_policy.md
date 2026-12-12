@@ -19,6 +19,13 @@ Kotohako (“the app”) respects your privacy. This policy explains how the app
 The app never asks for your name, email address or phone number, and there is no account to create.
 It contains no analytics, no crash reporting and no advertising SDK.
 
+## Recording
+
+The app records your microphone, and the sound of a call app you choose, only when you start a recording.
+Recording and transcription happen entirely on your Mac. Nothing is sent to the developer or anyone else.
+If you keep a recording, it is saved as an m4a file in a folder you choose; otherwise it is deleted.
+Tell the other person and get their consent before recording a call.
+
 ## Audio and transcripts
 
 **Everything the app handles — video, audio and the resulting text — is processed entirely on your Mac.**
@@ -65,4 +72,4 @@ If this policy changes, this page will be updated and the date below revised.
 
 Questions about this policy can be sent through the [support page]({{ site.baseurl }}/en/support/).
 
-Last updated: September 4, 2026
+Last updated: December 11, 2026
